@@ -547,3 +547,82 @@ header{
     color:var(--secondary);
 
 }
+/* ================= CASE STUDIES ================= */
+
+.case-studies{
+
+    background:#fff;
+
+}
+
+.case-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.case-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.case-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.case-image{
+
+    height:220px;
+
+    background:linear-gradient(135deg,#2563EB,#60A5FA);
+
+}
+
+.case-content{
+
+    padding:30px;
+
+}
+
+.case-content span{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+.case-content h3{
+
+    margin:15px 0;
+
+    color:var(--secondary);
+
+}
+
+.case-content a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
