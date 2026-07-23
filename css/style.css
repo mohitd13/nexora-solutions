@@ -218,9 +218,20 @@ header{
     color:#fff;
 
 }
+.hero-right{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
 
 .hero-right img{
+
     width:100%;
+    max-width:620px;
+    animation:float 5s ease-in-out infinite;
+
 }
 
 
@@ -624,5 +635,20 @@ header{
     color:var(--primary);
 
     font-weight:600;
+
+}
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
 
 }
